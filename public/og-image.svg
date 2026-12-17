@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1422"/>
+      <stop offset="100%" stop-color="#162A3D"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#F5B301"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- honeycomb -->
+  <g opacity="0.08" stroke="#F5B301" stroke-width="1" fill="none">
+    <path d="M80 80L120 60L160 80L160 120L120 140L80 120Z"/><path d="M160 80L200 60L240 80L240 120L200 140L160 120Z"/>
+    <path d="M240 80L280 60L320 80L320 120L280 140L240 120Z"/><path d="M960 480L1000 460L1040 480L1040 520L1000 540L960 520Z"/>
+    <path d="M1040 480L1080 460L1120 480L1120 520L1080 540L1040 520Z"/><path d="M880 480L920 460L960 480L960 520L920 540L880 520Z"/>
+    <path d="M1000 400L1040 380L1080 400L1080 440L1040 460L1000 440Z"/>
+  </g>
+  <circle cx="980" cy="160" r="180" fill="#F5B301" fill-opacity="0.08"/>
+  <circle cx="980" cy="160" r="110" fill="#F5B301" fill-opacity="0.06"/>
+
+  <!-- logo mark -->
+  <g transform="translate(100,180) scale(2.2)">
+    <path d="M32 3L56 17V47L32 61L8 47V17L32 3Z" fill="url(#g)"/>
+    <path d="M32 3L56 17V47L32 61L8 47V17L32 3Z" stroke="#D99500" stroke-width="1.2"/>
+    <ellipse cx="32" cy="31" rx="7" ry="9" fill="#1F1A0A"/>
+    <rect x="26" y="27" width="12" height="2.2" rx="1.1" fill="#F5B301"/>
+    <rect x="26.5" y="31.5" width="11" height="2.2" rx="1.1" fill="#F5B301"/>
+    <path d="M26 24C22 20 18 19 16 22C14 25 17 29 22 30" stroke="#F4FBFF" stroke-width="1.6" stroke-linecap="round" fill="#EAF6FF" fill-opacity="0.7"/>
+    <path d="M38 24C42 20 46 19 48 22C50 25 47 29 42 30" stroke="#F4FBFF" stroke-width="1.6" stroke-linecap="round" fill="#EAF6FF" fill-opacity="0.7"/>
+    <circle cx="30" cy="25.5" r="1" fill="#FFF8D6"/>
+    <circle cx="34" cy="25.5" r="1" fill="#FFF8D6"/>
+  </g>
+
+  <text x="260" y="250" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="72" fill="#FFFFFF">Bee</text>
+  <text x="400" y="250" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="72" fill="#F5B301">Associates</text>
+  <text x="260" y="300" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="24" fill="#A8B8CC" letter-spacing="6">SOLAR &amp; CCTV SOLUTIONS</text>
+
+  <text x="260" y="390" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="40" fill="#FFFFFF">Power Your Home. Protect What Matters.</text>
+  <text x="260" y="445" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#C5D2E0">Cherukunnu, Kannur, Kerala  |  +91 89431 86090</text>
+
+  <rect x="260" y="490" width="220" height="52" rx="12" fill="#F5B301"/>
+  <text x="370" y="523" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#1A1400">Get Free Quote</text>
+</svg>

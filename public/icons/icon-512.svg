@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0F172A"/>
+  <g transform="translate(96,86) scale(5)">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#FFD166"/>
+        <stop offset="100%" stop-color="#F5B301"/>
+      </linearGradient>
+    </defs>
+    <path d="M32 3L56 17V47L32 61L8 47V17L32 3Z" fill="url(#g)"/>
+    <path d="M32 3L56 17V47L32 61L8 47V17L32 3Z" stroke="#D99500" stroke-width="1.2"/>
+    <ellipse cx="32" cy="31" rx="7" ry="9" fill="#1F1A0A"/>
+    <rect x="26" y="27" width="12" height="2.2" rx="1.1" fill="#F5B301"/>
+    <rect x="26.5" y="31.5" width="11" height="2.2" rx="1.1" fill="#F5B301"/>
+    <path d="M26 24C22 20 18 19 16 22C14 25 17 29 22 30" stroke="#F4FBFF" stroke-width="1.4" stroke-linecap="round" fill="#EAF6FF" fill-opacity="0.7"/>
+    <path d="M38 24C42 20 46 19 48 22C50 25 47 29 42 30" stroke="#F4FBFF" stroke-width="1.4" stroke-linecap="round" fill="#EAF6FF" fill-opacity="0.7"/>
+    <circle cx="30" cy="25.5" r="1" fill="#FFF8D6"/>
+    <circle cx="34" cy="25.5" r="1" fill="#FFF8D6"/>
+  </g>
+  <text x="256" y="430" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="44" fill="#FFFFFF">Bee Associates</text>
+</svg>
